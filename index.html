@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Scope of the variable</title>
+    </head>
+    <body>
+        <button type="button" onclick="myfunction()">CLICK ME. NOW.</button>
+        <p id="demo"></p>
+        <p id="demo1"></p>
+        <p id="demo2"></p>
+        <script>
+            var b = 68;
+            function myfunction() {
+                var a = 63
+                document.getElementById("demo").innerHTML ="This is b*a =" + b*a;
+            }
+            document.getElementById("demo1").innerHTML ="This is value of global variable b =" + b;
+            document.getElementById("demo2").innerHTML ="This is local variable a =" + a;
+        </script>
+    </body>
+</html>
